@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEX - Domain Checker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">JEX</div>
+            <div class="tagline">Professional Domain Checker</div>
+        </div>
+
+        <div class="main-card">
+            <div class="search-section">
+                <div class="domain-input-group">
+                    <input type="text" id="domainInput" class="domain-input" placeholder="Enter domain name (e.g., example.com)" autocomplete="off">
+                    <div class="search-status" id="searchStatus"></div>
+                </div>
+
+                <div class="tld-selector" id="tldSelector">
+                    <div class="tld-btn selected" data-tld="com">.com</div>
+                    <div class="tld-btn" data-tld="net">.net</div>
+                    <div class="tld-btn" data-tld="org">.org</div>
+                    <div class="tld-btn" data-tld="io">.io</div>
+                    <div class="tld-btn" data-tld="co">.co</div>
+                    <div class="tld-btn" data-tld="ai">.ai</div>
+                    <div class="tld-btn" data-tld="dev">.dev</div>
+                    <div class="tld-btn" data-tld="app">.app</div>
+                </div>
+
+                <div class="bulk-toggle">
+                    <button class="toggle-btn" id="bulkToggle">Switch to Bulk Check</button>
+                </div>
+
+                <textarea id="bulkInput" class="bulk-input" placeholder="Enter multiple domains, one per line:&#10;example.com&#10;test.net&#10;mysite.org"></textarea>
+            </div>
+
+            <div class="results-grid" id="resultsGrid"></div>
+            <div class="suggestions" id="suggestions" style="display: none;">
+                <div class="suggestions-title">Alternative Suggestions:</div>
+                <div class="suggestion-list" id="suggestionList"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils/debounce.js"></script>
+    <script src="js/utils/api.js"></script>
+    <script src="js/components/domainInput.js"></script>
+    <script src="js/components/resultsDisplay.js"></script>
+    <script src="js/components/tldSelector.js"></script>
+    <script src="js/components/pricingTable.js"></script>
+    <script src="js/components/whoisInfo.js"></script>
+    <script src="js/components/bulkChecker.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
